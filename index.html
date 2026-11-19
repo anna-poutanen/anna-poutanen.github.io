@@ -159,14 +159,82 @@
       </article>
 
       <article>
+        <h3>vLLM <span class="at">&mdash; Open Source</span></h3>
+        <p class="when">Oct. 2026 &middot; Python, pytest</p>
+        <p>
+          Authored a fix for duplicate request IDs when vLLM&rsquo;s serving benchmarks
+          oversample filtered datasets. The patch preserves original requests, payloads,
+          and seeded sample selection. I added dataset and server regression tests and
+          validated the benchmark client against a local HTTP test service.
+        </p>
+        <p><a href="https://github.com/vllm-project/vllm/pull/64537" target="_blank" rel="noopener noreferrer">Open PR #64537</a></p>
+      </article>
+
+      <article>
+        <h3>Agent Patch Verifier</h3>
+        <p class="when">Nov. 2026 &middot; Python, pytest, Git</p>
+        <p>
+          A CLI in development that checks proposed Python patches by running
+          requirement-linked pytest cases against base and patched revisions in isolated
+          Git worktrees. It distinguishes supported regressions and incomplete fixes from
+          inconclusive runs, and produces reproducible JSON and Markdown evidence bundles
+          with source provenance, commands, captured output, and hash checks.
+        </p>
+        <p><a href="https://github.com/anna-poutanen/agent-patch-verifier" target="_blank" rel="noopener noreferrer">Code</a></p>
+      </article>
+
+      <article>
+        <h3>Find Your Way <span class="at">&mdash; Hearts Against Homelessness</span></h3>
+        <p class="when">Nov. 2026 &middot; TypeScript, React, Cloudflare D1, R2</p>
+        <p>
+          A directory of shelter, housing, and support services for Hearts Against Homelessness.
+          I built searchable listings and filters, persistent profiles and favourites,
+          organization submissions, and an admin approval queue with audit logs.
+          Cloudflare D1 stores the application data, and R2 handles uploaded files.
+        </p>
+        <p>
+          <a href="https://github.com/anna-poutanen/find-your-way" target="_blank" rel="noopener noreferrer">Code</a> &middot;
+          <a href="https://find-your-way-hah.reflectivechime.chatgpt.site" target="_blank" rel="noopener noreferrer">Live site</a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Agent Regression Tester</h3>
+        <p class="when">Oct. 2026 &middot; Python, Pydantic AI, pytest</p>
+        <p>
+          A local alpha for turning an agent&rsquo;s tool-call failures into reviewed
+          regression tests. Records traces, replays agents against saved tool responses,
+          and checks forbidden or missing calls, arguments, and ordering. Includes a
+          support agent with a guarded refund ledger and 22 reviewed scenarios, plus
+          optional local-model inference and synthetic-data LoRA experiments.
+        </p>
+        <p><a href="https://github.com/anna-poutanen/agent-regression-tester" target="_blank" rel="noopener noreferrer">Code</a></p>
+      </article>
+
+      <article>
         <h3>Semantic Search Engine</h3>
         <p class="when">Sept. 2026 &ndash; Present &middot; Python, TypeScript, MLX, SQLite</p>
         <ul>
           <li>Built local semantic code search for Python, JavaScript, and TypeScript using Qwen embeddings, SQLite keyword/vector retrieval, and incremental indexing with persistent embedding reuse.</li>
-          <li>Released a VS Code preview and MCP integration supporting file watching, unsaved-buffer search, cancellation, and token-budgeted context for coding agents.</li>
+          <li>Released an Apple Silicon Mac download, VS Code extension, and MCP integration supporting file watching, unsaved-buffer search, cancellation, and token-budgeted context for coding agents.</li>
           <li>Evaluated 106 frozen queries across 5 repositories, retrieving complete source evidence for 83/88 positive cases; measured 175 ms p95 HTTP latency on a held-out repository.</li>
         </ul>
-        <p><a href="https://github.com/anna-poutanen/semantic-search-engine" target="_blank" rel="noopener noreferrer">Code</a></p>
+        <p>
+          <a href="https://github.com/anna-poutanen/semantic-search-engine" target="_blank" rel="noopener noreferrer">Code</a> &middot;
+          <a href="https://github.com/anna-poutanen/semantic-search-engine/releases/tag/v0.1.5" target="_blank" rel="noopener noreferrer">Mac download</a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Job Co-Pilot</h3>
+        <p class="when">July 2026 &middot; Python, Flask, SQLite</p>
+        <p>
+          A local dashboard I built to manage my schedule and co-op search. Combines
+          calendar feeds and email digests, extracts to-dos, finds early-career software
+          jobs, and tracks applications in SQLite. It also drafts outreach and cover
+          letters grounded in my resume, with previews before sending email.
+        </p>
+        <p><a href="https://github.com/anna-poutanen/wingman" target="_blank" rel="noopener noreferrer">Code</a></p>
       </article>
 
       <article>
