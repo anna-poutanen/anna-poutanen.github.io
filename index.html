@@ -31,6 +31,7 @@
     <nav class="tabs">
       <a href="/">Home</a>
       <a href="/experience">Experience</a>
+      <a href="/open-source">Open Source</a>
       <a href="/projects">Projects</a>
       <a href="/education">Education</a>
       <a href="/contact">Contact</a>
@@ -131,12 +132,12 @@
       </article>
     </section>
 
-    <!-- =========================== PROJECTS =========================== -->
-    <section data-route="/projects" hidden>
-      <h2>Projects</h2>
+    <!-- ========================= OPEN SOURCE ========================== -->
+    <section data-route="/open-source" hidden>
+      <h2>Open Source</h2>
 
       <article>
-        <h3>PgDog <span class="at">&mdash; Open Source</span></h3>
+        <h3>PgDog</h3>
         <p class="when">Oct. 2026 &middot; Rust, PostgreSQL</p>
         <ul>
           <li>Fixed <code>SET LOCAL &hellip; DEFAULT</code> handling in Rust, preserving session timeouts and warnings outside transactions; tested simple/extended protocols against PostgreSQL and sharded/unsharded PgDog.</li>
@@ -149,7 +150,7 @@
       </article>
 
       <article>
-        <h3>PostHog <span class="at">&mdash; Open Source</span></h3>
+        <h3>PostHog</h3>
         <p class="when">Oct. 2026 &middot; TypeScript, OpenTelemetry</p>
         <ul>
           <li>Restored Pydantic AI tool inputs and outputs in PostHog&rsquo;s Conversation view with a TypeScript ingestion patch mapping OpenTelemetry attributes with independent legacy fallbacks.</li>
@@ -159,7 +160,7 @@
       </article>
 
       <article>
-        <h3>PostHog Python SDK <span class="at">&mdash; Open Source</span></h3>
+        <h3>PostHog Python SDK</h3>
         <p class="when">Dec. 2026 &middot; Python, LangChain, pytest</p>
         <ul>
           <li>Fixed missing service tiers on streamed and OpenAI Responses API calls in PostHog&rsquo;s LangChain integration, which had caused flex and priority calls to be priced at the standard rate.</li>
@@ -169,7 +170,7 @@
       </article>
 
       <article>
-        <h3>Apache DataFusion SQL Parser <span class="at">&mdash; Open Source</span></h3>
+        <h3>Apache DataFusion SQL Parser</h3>
         <p class="when">Dec. 2026 &middot; Rust, PostgreSQL</p>
         <ul>
           <li>Added support for function arguments in PostgreSQL <code>CREATE TRIGGER &hellip; EXECUTE FUNCTION</code> statements, which the Rust parser had rejected by reading them as data types.</li>
@@ -179,7 +180,7 @@
       </article>
 
       <article>
-        <h3>vLLM <span class="at">&mdash; Open Source</span></h3>
+        <h3>vLLM</h3>
         <p class="when">Oct. 2026 &middot; Python, pytest</p>
         <p>
           Authored a fix for duplicate request IDs when vLLM&rsquo;s serving benchmarks
@@ -189,6 +190,11 @@
         </p>
         <p><a href="https://github.com/vllm-project/vllm/pull/64537" target="_blank" rel="noopener noreferrer">Open PR #64537</a></p>
       </article>
+    </section>
+
+    <!-- =========================== PROJECTS =========================== -->
+    <section data-route="/projects" hidden>
+      <h2>Projects</h2>
 
       <article>
         <h3>Agent Patch Verifier</h3>

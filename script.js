@@ -11,6 +11,7 @@ const tabs = document.querySelectorAll('.tabs a');
 const TITLES = {
   '/': 'Anna Poutanen',
   '/experience': 'Experience — Anna Poutanen',
+  '/open-source': 'Open Source — Anna Poutanen',
   '/projects': 'Projects — Anna Poutanen',
   '/education': 'Education — Anna Poutanen',
   '/contact': 'Contact — Anna Poutanen',
