@@ -159,6 +159,26 @@
       </article>
 
       <article>
+        <h3>PostHog Python SDK <span class="at">&mdash; Open Source</span></h3>
+        <p class="when">Dec. 2026 &middot; Python, LangChain, pytest</p>
+        <ul>
+          <li>Fixed missing service tiers on streamed and OpenAI Responses API calls in PostHog&rsquo;s LangChain integration, which had caused flex and priority calls to be priced at the standard rate.</li>
+          <li>Added regression tests separating requested from served tiers; validated the real LangChain OpenAI client against a local API stub across streamed and non-streamed calls.</li>
+        </ul>
+        <p><a href="https://github.com/PostHog/posthog-python/pull/1433" target="_blank" rel="noopener noreferrer">Merged PR #1433</a></p>
+      </article>
+
+      <article>
+        <h3>Apache DataFusion SQL Parser <span class="at">&mdash; Open Source</span></h3>
+        <p class="when">Dec. 2026 &middot; Rust, PostgreSQL</p>
+        <ul>
+          <li>Added support for function arguments in PostgreSQL <code>CREATE TRIGGER &hellip; EXECUTE FUNCTION</code> statements, which the Rust parser had rejected by reading them as data types.</li>
+          <li>Matched PostgreSQL&rsquo;s grammar by accepting literals and bare names while rejecting expressions; added round-trip and error-case tests plus a fuzzing seed.</li>
+        </ul>
+        <p><a href="https://github.com/apache/datafusion-sqlparser-rs/pull/3162" target="_blank" rel="noopener noreferrer">Merged PR #3162</a></p>
+      </article>
+
+      <article>
         <h3>vLLM <span class="at">&mdash; Open Source</span></h3>
         <p class="when">Oct. 2026 &middot; Python, pytest</p>
         <p>
